@@ -24,10 +24,10 @@ Tránh lồng thêm một lớp như `nha-cung-cap\nha-cung-cap-main\public`.
 Nếu đã cài Git, có thể mở terminal trong `C:\xampp\htdocs` và dùng:
 
 ```text
-git clone LINK_REPOSITORY_CUA_BAN nha-cung-cap
+git clone https://github.com/MinhQuang-intern/Web-PHP.git nha-cung-cap
 ```
 
-Thay `LINK_REPOSITORY_CUA_BAN` bằng URL repository thực tế. Repository riêng tư cần đăng nhập GitHub hoặc được chủ repository cấp quyền.
+Lệnh này dùng cho repository `MinhQuang-intern/Web-PHP` sau khi code đã được tải lên. Repository riêng tư cần đăng nhập GitHub hoặc được chủ repository cấp quyền.
 
 ## 2. Khởi động XAMPP
 
