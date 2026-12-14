@@ -1,23 +1,6 @@
-# SupplyDesk — backend PHP thuần, tìm kiếm AJAX
+# SupplyDesk — backend PHP thuần
 
-Bản rút gọn có **7 trang PHP chính**. Backend dùng PHP thuần và PDO, không Node.js hoặc framework. Tìm kiếm/lọc có AJAX bằng đoạn JavaScript nhỏ phía trình duyệt, dùng lại chính trang PHP và không tạo thêm file API. Thêm/sửa/xóa vẫn gửi form PHP thông thường.
-
-**Chạy trên máy khác:** xem [hướng dẫn tải từ GitHub, tạo database và chạy bằng XAMPP](docs/CHAY_TREN_MAY_KHAC.md). Dùng PHP 8.0 trở lên với PDO MySQL. Gói source chứa SQL và dữ liệu mẫu; dữ liệu đã nhập ở máy cũ cần xuất/nhập riêng nếu muốn giữ lại.
-
-File vấn đáp để vừa chỉ code vừa nói: [Thêm, Sửa, Xóa, Tìm kiếm, Lọc và AJAX](docs/GIAI_THICH_TAT_CA_CAC_NUT.md).
-
-## Tìm nhanh code cho thầy
-
-**Mở `public/suppliers.php` là có đủ các chức năng NCC.** Dùng Ctrl+F tìm:
-
-| Thầy hỏi | Từ khóa trong suppliers.php |
-| --- | --- |
-| Thêm / Sửa / Lưu | FORM NCC, LƯU NCC, INSERT INTO suppliers, UPDATE suppliers |
-| Xóa | XÓA NCC, DELETE FROM suppliers |
-| Tìm kiếm / Lọc | TÌM KIẾM VÀ LỌC, supplier_where, LIKE |
-| Xem chi tiết | CHI TIẾT NCC |
-| Đánh giá | ĐÁNH GIÁ, delete_review |
-| Xuất CSV | XUẤT CSV |
+Backend dùng PHP thuần và PDO, không Node.js hoặc framework. Tìm kiếm/lọc có AJAX bằng đoạn JavaScript nhỏ phía trình duyệt, dùng lại chính trang PHP và không tạo thêm file API. Thêm/sửa/xóa vẫn gửi form PHP thông thường.
 
 ## Cấu trúc đã gom
 
